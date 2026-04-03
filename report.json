@@ -1,0 +1,10 @@
+{
+    "timestamp": "2026-03-25 13:29:53.811993",
+    "average_score": 83.04635761589404,
+    "final_score": 100,
+    "total_alerts": 65,
+    "alerts": [
+        "Multiple people",
+        "Phone detected"
+    ]
+}
